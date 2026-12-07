@@ -1,5 +1,5 @@
 // 离线缓存：先给缓存，没有再走网络，同时回填缓存
-const CACHE = 'mayhem-v1';
+const CACHE = 'mayhem-v5';
 const PRECACHE = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   self.skipWaiting();
